@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Form Pendaftaran</title>
+  <style>
+    body {
+      background-color: #fefdfd;
+      font-family: Arial;
+    }
+
+    .container {
+      width: 500px;
+      margin: 50px auto;
+      border: 2px solid black;
+      background-color: rgb(251, 216, 221);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    td, th {
+      border: 1px solid black;
+      padding: 10px;
+    }
+
+    .header {
+      text-align: center;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .subheader {
+      text-align: center;
+      font-size: 14px;
+    }
+
+    .logo {
+      width: 80px;
+    }
+
+    input, select {
+      width: 95%;
+      padding: 8px;
+      border-radius: 5px;
+      border: 1px solid #999;
+    }
+
+    .submit-btn {
+      background-color: palevioletred;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      width: 100px;
+      cursor: pointer;
+    }
+
+    .submit-btn:hover {
+      background-color: palevioletred;
+    }
+
+    .back {
+      margin-left: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<a href="Layout.html">Kembali ke layout</a>
+
+<div class="container">
+  <table>
+    <tr>
+      <td rowspan="2" style="text-align:center;">
+        <img src="logo ubj.png" class="logo ubj">
+      </td>
+      <td class="header">FORM IDENTITAS MAHASISWA</td>
+    </tr>
+    <tr>
+      <td class="subheader">SILAHKAN ISI LENGKAP DATA DIRI ANDA !!</td>
+    </tr>
+
+    <tr>
+      <th>Label</th>
+      <th>Input</th>
+    </tr>
+
+    <tr>
+      <td>Nama</td>
+      <td><input type="text"></td>
+    </tr>
+
+    <tr>
+      <td>Email</td>
+      <td><input type="email"></td>
+    </tr>
+
+    <tr>
+      <td>Jenis Kelamin</td>
+      <td>
+        <select>
+          <option>Pilih</option>
+          <option>Laki-laki</option>
+          <option>Perempuan</option>
+        </select>
+      </td>
+    </tr>
+
+    <tr>
+      <td>Alamat</td>
+      <td><input type="text"></td>
+    </tr>
+
+    <tr>
+      <td>Kota</td>
+      <td><input type="text"></td>
+    </tr>
+
+    <tr>
+      <td>Kode Pos</td>
+      <td><input type="text"></td>
+    </tr>
+
+    <tr>
+      <td>Upload File</td>
+      <td><input type="file"></td>
+    </tr>
+
+    <tr>
+      <td colspan="2" style="text-align:center;">
+        <button class="submit-btn">Submit</button>
+      </td>
+    </tr>
+  </table>
+</div>
+
+</body>
+</html>
